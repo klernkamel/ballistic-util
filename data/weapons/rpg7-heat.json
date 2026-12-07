@@ -1,0 +1,56 @@
+{
+  "id": "rpg7-heat",
+  "name": "РПГ-7 кумулятивный",
+  "category": "launcher",
+  "minRange": 15,
+  "maxRange": 500,
+  "marks": [
+    {
+      "range": 50,
+      "label": "верхний крест"
+    },
+    {
+      "range": 100,
+      "label": "малый крест"
+    },
+    {
+      "range": 200,
+      "label": "2"
+    },
+    {
+      "range": 300,
+      "label": "3"
+    },
+    {
+      "range": 400,
+      "label": "4"
+    },
+    {
+      "range": 500,
+      "label": "5"
+    }
+  ],
+  "leads": [
+    {
+      "speedKph": 10,
+      "label": "1"
+    },
+    {
+      "speedKph": 20,
+      "label": "2"
+    },
+    {
+      "speedKph": 30,
+      "label": "3"
+    },
+    {
+      "speedKph": 40,
+      "label": "4"
+    },
+    {
+      "speedKph": 50,
+      "label": "5"
+    }
+  ],
+  "notes": "Осколочный и кумулятивный делят верхнюю шкалу ПГО-7."
+}

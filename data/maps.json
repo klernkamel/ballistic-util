@@ -1,0 +1,12 @@
+[
+  {
+    "id": "demo",
+    "name": "Полигон",
+    "heightGrid": "demo.json",
+    "gridOriginX": 0,
+    "gridNorthY": 900,
+    "squareMeters": 300,
+    "rowStart": 1,
+    "aliases": ["полигон", "demo"]
+  }
+]

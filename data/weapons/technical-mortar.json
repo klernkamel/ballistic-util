@@ -1,0 +1,210 @@
+{
+  "id": "technical-mortar",
+  "name": "Миномёт на техничке",
+  "category": "mortar",
+  "arc": "high",
+  "angleUnit": "degrees",
+  "muzzleVelocity": 109.89,
+  "gravity": 9.80665,
+  "minRange": 50,
+  "maxRange": 1231.4,
+  "samples": [
+    {
+      "range": 50,
+      "elevation": 88.84
+    },
+    {
+      "range": 75,
+      "elevation": 88.25
+    },
+    {
+      "range": 100,
+      "elevation": 87.67
+    },
+    {
+      "range": 125,
+      "elevation": 87.09
+    },
+    {
+      "range": 150,
+      "elevation": 86.5
+    },
+    {
+      "range": 175,
+      "elevation": 85.91
+    },
+    {
+      "range": 200,
+      "elevation": 85.33
+    },
+    {
+      "range": 225,
+      "elevation": 84.74
+    },
+    {
+      "range": 250,
+      "elevation": 84.14
+    },
+    {
+      "range": 275,
+      "elevation": 83.55
+    },
+    {
+      "range": 300,
+      "elevation": 82.95
+    },
+    {
+      "range": 325,
+      "elevation": 82.35
+    },
+    {
+      "range": 350,
+      "elevation": 81.74
+    },
+    {
+      "range": 375,
+      "elevation": 81.13
+    },
+    {
+      "range": 400,
+      "elevation": 80.52
+    },
+    {
+      "range": 425,
+      "elevation": 79.9
+    },
+    {
+      "range": 450,
+      "elevation": 79.28
+    },
+    {
+      "range": 475,
+      "elevation": 78.66
+    },
+    {
+      "range": 500,
+      "elevation": 78.02
+    },
+    {
+      "range": 525,
+      "elevation": 77.38
+    },
+    {
+      "range": 550,
+      "elevation": 76.74
+    },
+    {
+      "range": 575,
+      "elevation": 76.08
+    },
+    {
+      "range": 600,
+      "elevation": 75.42
+    },
+    {
+      "range": 625,
+      "elevation": 74.75
+    },
+    {
+      "range": 650,
+      "elevation": 74.07
+    },
+    {
+      "range": 675,
+      "elevation": 73.38
+    },
+    {
+      "range": 700,
+      "elevation": 72.68
+    },
+    {
+      "range": 725,
+      "elevation": 71.97
+    },
+    {
+      "range": 750,
+      "elevation": 71.24
+    },
+    {
+      "range": 775,
+      "elevation": 70.5
+    },
+    {
+      "range": 800,
+      "elevation": 69.74
+    },
+    {
+      "range": 825,
+      "elevation": 68.97
+    },
+    {
+      "range": 850,
+      "elevation": 68.17
+    },
+    {
+      "range": 875,
+      "elevation": 67.36
+    },
+    {
+      "range": 900,
+      "elevation": 66.52
+    },
+    {
+      "range": 925,
+      "elevation": 65.65
+    },
+    {
+      "range": 950,
+      "elevation": 64.76
+    },
+    {
+      "range": 975,
+      "elevation": 63.82
+    },
+    {
+      "range": 1000,
+      "elevation": 62.85
+    },
+    {
+      "range": 1025,
+      "elevation": 61.83
+    },
+    {
+      "range": 1050,
+      "elevation": 60.75
+    },
+    {
+      "range": 1075,
+      "elevation": 59.6
+    },
+    {
+      "range": 1100,
+      "elevation": 58.35
+    },
+    {
+      "range": 1125,
+      "elevation": 57.0
+    },
+    {
+      "range": 1150,
+      "elevation": 55.47
+    },
+    {
+      "range": 1175,
+      "elevation": 53.7
+    },
+    {
+      "range": 1200,
+      "elevation": 51.48
+    },
+    {
+      "range": 1225,
+      "elevation": 47.92
+    },
+    {
+      "range": 1231,
+      "elevation": 45.72
+    }
+  ],
+  "notes": "Та же траектория, что у 81/82. Угол показан в градусах. Если на стволе тысячные — выбери обычный миномёт."
+}

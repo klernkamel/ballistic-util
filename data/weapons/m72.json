@@ -1,0 +1,35 @@
+{
+  "id": "m72",
+  "name": "M72",
+  "category": "launcher",
+  "minRange": 50,
+  "maxRange": 350,
+  "marks": [
+    {
+      "range": 100,
+      "label": "100"
+    },
+    {
+      "range": 150,
+      "label": "150"
+    },
+    {
+      "range": 200,
+      "label": "200"
+    },
+    {
+      "range": 250,
+      "label": "250"
+    },
+    {
+      "range": 300,
+      "label": "300"
+    },
+    {
+      "range": 350,
+      "label": "350"
+    }
+  ],
+  "leads": [],
+  "notes": "Низ мушки — ещё +50 м к выставленной дистанции."
+}

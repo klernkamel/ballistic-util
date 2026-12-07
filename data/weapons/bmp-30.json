@@ -1,0 +1,135 @@
+{
+  "id": "bmp-30",
+  "name": "БМП, пушка 30 мм",
+  "category": "gun",
+  "arc": "low",
+  "angleUnit": "mils",
+  "muzzleVelocity": 960,
+  "gravity": 9.80665,
+  "minRange": 50,
+  "maxRange": 1500,
+  "samples": [
+    {
+      "range": 50,
+      "elevation": 0.27
+    },
+    {
+      "range": 100,
+      "elevation": 0.54
+    },
+    {
+      "range": 150,
+      "elevation": 0.81
+    },
+    {
+      "range": 200,
+      "elevation": 1.08
+    },
+    {
+      "range": 250,
+      "elevation": 1.35
+    },
+    {
+      "range": 300,
+      "elevation": 1.63
+    },
+    {
+      "range": 350,
+      "elevation": 1.9
+    },
+    {
+      "range": 400,
+      "elevation": 2.17
+    },
+    {
+      "range": 450,
+      "elevation": 2.44
+    },
+    {
+      "range": 500,
+      "elevation": 2.71
+    },
+    {
+      "range": 550,
+      "elevation": 2.98
+    },
+    {
+      "range": 600,
+      "elevation": 3.25
+    },
+    {
+      "range": 650,
+      "elevation": 3.52
+    },
+    {
+      "range": 700,
+      "elevation": 3.79
+    },
+    {
+      "range": 750,
+      "elevation": 4.06
+    },
+    {
+      "range": 800,
+      "elevation": 4.34
+    },
+    {
+      "range": 850,
+      "elevation": 4.61
+    },
+    {
+      "range": 900,
+      "elevation": 4.88
+    },
+    {
+      "range": 950,
+      "elevation": 5.15
+    },
+    {
+      "range": 1000,
+      "elevation": 5.42
+    },
+    {
+      "range": 1050,
+      "elevation": 5.69
+    },
+    {
+      "range": 1100,
+      "elevation": 5.96
+    },
+    {
+      "range": 1150,
+      "elevation": 6.23
+    },
+    {
+      "range": 1200,
+      "elevation": 6.5
+    },
+    {
+      "range": 1250,
+      "elevation": 6.77
+    },
+    {
+      "range": 1300,
+      "elevation": 7.05
+    },
+    {
+      "range": 1350,
+      "elevation": 7.32
+    },
+    {
+      "range": 1400,
+      "elevation": 7.59
+    },
+    {
+      "range": 1450,
+      "elevation": 7.86
+    },
+    {
+      "range": 1500,
+      "elevation": 8.13
+    }
+  ],
+  "leads": [],
+  "notes": "Настильная таблица 30 мм, около 960 м/с. Поправка вверх над целью."
+}

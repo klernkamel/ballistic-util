@@ -1,0 +1,27 @@
+{
+  "id": "smaw",
+  "name": "SMAW",
+  "category": "launcher",
+  "minRange": 50,
+  "maxRange": 500,
+  "marks": [
+    {
+      "range": 200,
+      "label": "200"
+    },
+    {
+      "range": 300,
+      "label": "300"
+    },
+    {
+      "range": 400,
+      "label": "400"
+    },
+    {
+      "range": 500,
+      "label": "500"
+    }
+  ],
+  "leads": [],
+  "notes": "Риски прицела SMAW."
+}

@@ -1,0 +1,16 @@
+{
+  "id": "nlaw",
+  "name": "NLAW",
+  "category": "launcher",
+  "markMode": "inside-max",
+  "minRange": 20,
+  "maxRange": 600,
+  "marks": [
+    {
+      "range": 600,
+      "label": "прямая"
+    }
+  ],
+  "leads": [],
+  "notes": "До 600 м ракета держит прямую. Дальше топливо кончается и она падает."
+}

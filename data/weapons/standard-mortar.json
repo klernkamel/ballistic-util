@@ -1,0 +1,210 @@
+{
+  "id": "standard-mortar",
+  "name": "Миномёт 81/82 мм",
+  "category": "mortar",
+  "arc": "high",
+  "angleUnit": "mils",
+  "muzzleVelocity": 109.89,
+  "gravity": 9.80665,
+  "minRange": 50,
+  "maxRange": 1231.4,
+  "samples": [
+    {
+      "range": 50,
+      "elevation": 1579.3
+    },
+    {
+      "range": 75,
+      "elevation": 1569.0
+    },
+    {
+      "range": 100,
+      "elevation": 1558.6
+    },
+    {
+      "range": 125,
+      "elevation": 1548.2
+    },
+    {
+      "range": 150,
+      "elevation": 1537.8
+    },
+    {
+      "range": 175,
+      "elevation": 1527.4
+    },
+    {
+      "range": 200,
+      "elevation": 1516.9
+    },
+    {
+      "range": 225,
+      "elevation": 1506.4
+    },
+    {
+      "range": 250,
+      "elevation": 1495.9
+    },
+    {
+      "range": 275,
+      "elevation": 1485.3
+    },
+    {
+      "range": 300,
+      "elevation": 1474.7
+    },
+    {
+      "range": 325,
+      "elevation": 1464.0
+    },
+    {
+      "range": 350,
+      "elevation": 1453.2
+    },
+    {
+      "range": 375,
+      "elevation": 1442.4
+    },
+    {
+      "range": 400,
+      "elevation": 1431.5
+    },
+    {
+      "range": 425,
+      "elevation": 1420.5
+    },
+    {
+      "range": 450,
+      "elevation": 1409.5
+    },
+    {
+      "range": 475,
+      "elevation": 1398.3
+    },
+    {
+      "range": 500,
+      "elevation": 1387.1
+    },
+    {
+      "range": 525,
+      "elevation": 1375.7
+    },
+    {
+      "range": 550,
+      "elevation": 1364.2
+    },
+    {
+      "range": 575,
+      "elevation": 1352.6
+    },
+    {
+      "range": 600,
+      "elevation": 1340.8
+    },
+    {
+      "range": 625,
+      "elevation": 1328.9
+    },
+    {
+      "range": 650,
+      "elevation": 1316.8
+    },
+    {
+      "range": 675,
+      "elevation": 1304.5
+    },
+    {
+      "range": 700,
+      "elevation": 1292.1
+    },
+    {
+      "range": 725,
+      "elevation": 1279.4
+    },
+    {
+      "range": 750,
+      "elevation": 1266.5
+    },
+    {
+      "range": 775,
+      "elevation": 1253.3
+    },
+    {
+      "range": 800,
+      "elevation": 1239.8
+    },
+    {
+      "range": 825,
+      "elevation": 1226.1
+    },
+    {
+      "range": 850,
+      "elevation": 1212.0
+    },
+    {
+      "range": 875,
+      "elevation": 1197.5
+    },
+    {
+      "range": 900,
+      "elevation": 1182.6
+    },
+    {
+      "range": 925,
+      "elevation": 1167.2
+    },
+    {
+      "range": 950,
+      "elevation": 1151.2
+    },
+    {
+      "range": 975,
+      "elevation": 1134.6
+    },
+    {
+      "range": 1000,
+      "elevation": 1117.3
+    },
+    {
+      "range": 1025,
+      "elevation": 1099.2
+    },
+    {
+      "range": 1050,
+      "elevation": 1079.9
+    },
+    {
+      "range": 1075,
+      "elevation": 1059.5
+    },
+    {
+      "range": 1100,
+      "elevation": 1037.4
+    },
+    {
+      "range": 1125,
+      "elevation": 1013.3
+    },
+    {
+      "range": 1150,
+      "elevation": 986.2
+    },
+    {
+      "range": 1175,
+      "elevation": 954.7
+    },
+    {
+      "range": 1200,
+      "elevation": 915.2
+    },
+    {
+      "range": 1225,
+      "elevation": 851.9
+    },
+    {
+      "range": 1231,
+      "elevation": 812.8
+    }
+  ],
+  "notes": "Высокая дуга без сопротивления воздуха, 109.89 м/с. На ровной земле шкала 800–1579 тысячных."
+}

@@ -1,0 +1,48 @@
+{
+  "id": "rpg7-tandem",
+  "name": "РПГ-7 тандем",
+  "category": "launcher",
+  "minRange": 20,
+  "maxRange": 350,
+  "marks": [
+    {
+      "range": 50,
+      "label": "сдвоенная"
+    },
+    {
+      "range": 100,
+      "label": "100"
+    },
+    {
+      "range": 150,
+      "label": "150"
+    },
+    {
+      "range": 200,
+      "label": "200"
+    }
+  ],
+  "leads": [
+    {
+      "speedKph": 10,
+      "label": "1"
+    },
+    {
+      "speedKph": 20,
+      "label": "2"
+    },
+    {
+      "speedKph": 30,
+      "label": "3"
+    },
+    {
+      "speedKph": 40,
+      "label": "4"
+    },
+    {
+      "speedKph": 50,
+      "label": "5"
+    }
+  ],
+  "notes": "ПГО-7, шкала тандема. Сдвоенная линия — 50 м. Метки 1–5 сбоку — 10–50 км/ч поперёк."
+}

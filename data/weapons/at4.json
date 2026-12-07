@@ -1,0 +1,27 @@
+{
+  "id": "at4",
+  "name": "AT4",
+  "category": "launcher",
+  "minRange": 50,
+  "maxRange": 400,
+  "marks": [
+    {
+      "range": 100,
+      "label": "100"
+    },
+    {
+      "range": 200,
+      "label": "200"
+    },
+    {
+      "range": 300,
+      "label": "300"
+    },
+    {
+      "range": 400,
+      "label": "400"
+    }
+  ],
+  "leads": [],
+  "notes": "Низ мушки — ещё +100 м к выставленной дистанции."
+}

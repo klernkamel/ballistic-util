@@ -1,0 +1,111 @@
+<Window x:Class="SquadOverlay.App.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Squad Overlay"
+        Width="1080"
+        Height="720"
+        MinWidth="360"
+        MinHeight="280"
+        WindowStyle="None"
+        AllowsTransparency="True"
+        Background="#F01B1E23"
+        Topmost="True"
+        ResizeMode="CanResize"
+        WindowStartupLocation="CenterScreen"
+        UseLayoutRounding="True">
+  <Grid>
+    <Grid.RowDefinitions>
+      <RowDefinition Height="42"/>
+      <RowDefinition Height="*"/>
+    </Grid.RowDefinitions>
+
+    <Grid x:Name="Header" Grid.Row="0" Background="#FF262A31">
+      <Grid.ColumnDefinitions>
+        <ColumnDefinition Width="*"/>
+        <ColumnDefinition Width="Auto"/>
+      </Grid.ColumnDefinitions>
+      <TextBlock x:Name="TitleText" Text="Squad Overlay" Foreground="#FFE8E6E3" VerticalAlignment="Center" Margin="14,0"
+                 FontSize="14" MouseLeftButtonDown="DragHeader"/>
+      <StackPanel Grid.Column="1" Orientation="Horizontal" VerticalAlignment="Center" Margin="0,0,8,0">
+        <Button x:Name="CollapseButton" Content="Свернуть" Width="92" Margin="4,0" Click="CollapseClick"/>
+        <Button x:Name="CloseButton" Content="Закрыть" Width="80" Margin="4,0" Click="CloseClick"/>
+      </StackPanel>
+    </Grid>
+
+    <Grid x:Name="Body" Grid.Row="1">
+      <Grid.ColumnDefinitions>
+        <ColumnDefinition x:Name="MapColumn" Width="*"/>
+        <ColumnDefinition Width="380"/>
+      </Grid.ColumnDefinitions>
+
+      <Grid x:Name="MapHost" Grid.Column="0" Margin="8"/>
+
+      <ScrollViewer Grid.Column="1" VerticalScrollBarVisibility="Auto" Margin="0,8,8,8">
+        <StackPanel x:Name="Card">
+          <TextBlock Text="Карта и ствол" Foreground="#FF9AA0A6" Margin="0,0,0,6"/>
+          <ComboBox x:Name="MapCombo" DisplayMemberPath="Name" Margin="0,0,0,6" SelectionChanged="SelectionChanged"/>
+          <ComboBox x:Name="WeaponCombo" DisplayMemberPath="Name" Margin="0,0,0,6" SelectionChanged="SelectionChanged"/>
+          <DockPanel Margin="0,0,0,8">
+            <TextBlock x:Name="SpeedLabel" DockPanel.Dock="Right" Foreground="#FFE8E6E3" Width="70" TextAlignment="Right"/>
+            <Slider x:Name="SpeedSlider" Minimum="0" Maximum="60" TickFrequency="10" IsSnapToTickEnabled="False" ValueChanged="SpeedChanged"/>
+          </DockPanel>
+          <StackPanel Orientation="Horizontal" Margin="0,0,0,8">
+            <Button Content="Сбросить точки" Margin="0,0,6,0" Click="ResetClick"/>
+            <Button Content="Посчитать" Click="RecalculateClick"/>
+          </StackPanel>
+
+          <Border Background="#FF262A31" Padding="12" CornerRadius="6" Margin="0,0,0,8">
+            <StackPanel>
+              <TextBlock x:Name="DistanceText" Foreground="#FFE8E6E3" FontSize="20" Text="Дистанция —"/>
+              <TextBlock x:Name="BearingText" Foreground="#FFE8E6E3" FontSize="16" Margin="0,4,0,0" Text="Азимут —"/>
+              <TextBlock x:Name="HeightText" Foreground="#FFE8E6E3" Margin="0,4,0,0" TextWrapping="Wrap" Text="Высота —"/>
+              <TextBlock x:Name="ElevationText" Foreground="#FFE2A84B" FontSize="18" Margin="0,8,0,0" TextWrapping="Wrap" Text="Угол —"/>
+              <TextBlock x:Name="SightText" Foreground="#FFE8E6E3" Margin="0,6,0,0" TextWrapping="Wrap" Text="Риска —"/>
+              <TextBlock x:Name="LeadText" Foreground="#FFE8E6E3" Margin="0,4,0,0" TextWrapping="Wrap" Text="Упреждение —"/>
+              <TextBlock x:Name="FlightText" Foreground="#FF9AA0A6" Margin="0,4,0,0" Text="Полёт —"/>
+              <TextBlock x:Name="WarningText" Foreground="#FFFF8A7A" Margin="0,8,0,0" TextWrapping="Wrap"/>
+              <TextBlock x:Name="NotesText" Foreground="#FF9AA0A6" Margin="0,8,0,0" TextWrapping="Wrap"/>
+            </StackPanel>
+          </Border>
+
+          <Grid x:Name="SightHost" Height="240" Margin="0,0,0,8"/>
+
+          <TextBlock Text="С экрана" Foreground="#FF9AA0A6" Margin="0,4,0,6"/>
+          <TextBlock x:Name="HotkeyHint" Foreground="#FF9AA0A6" TextWrapping="Wrap" Margin="0,0,0,6"
+                     Text="F9 показать, F10 свернуть сквозь клики, F8 цель с карты, Shift+F8 стрелок, Ctrl+F8 дальномер."/>
+          <DockPanel Margin="0,0,0,4">
+            <Button DockPanel.Dock="Right" Content="Обвести" Width="90" Click="PickCursor"/>
+            <TextBlock x:Name="CursorRectText" Foreground="#FFE8E6E3" VerticalAlignment="Center" Text="Координата: не задана"/>
+          </DockPanel>
+          <DockPanel Margin="0,0,0,4">
+            <Button DockPanel.Dock="Right" Content="Обвести" Width="90" Click="PickTitle"/>
+            <TextBlock x:Name="TitleRectText" Foreground="#FFE8E6E3" VerticalAlignment="Center" Text="Название: не задана"/>
+          </DockPanel>
+          <DockPanel Margin="0,0,0,4">
+            <Button DockPanel.Dock="Right" Content="Обвести" Width="90" Click="PickRange"/>
+            <TextBlock x:Name="RangeRectText" Foreground="#FFE8E6E3" VerticalAlignment="Center" Text="Дальномер: не задана"/>
+          </DockPanel>
+          <StackPanel Orientation="Horizontal" Margin="0,4,0,6">
+            <Button Content="Проверить области" Margin="0,0,6,0" Click="TestOcr"/>
+            <Button Content="Снова по карте" Click="UseMap"/>
+          </StackPanel>
+          <TextBlock x:Name="OcrRawText" Foreground="#FF9AA0A6" TextWrapping="Wrap" Margin="0,0,0,8"/>
+
+          <TextBlock Text="Клавиши" Foreground="#FF9AA0A6" Margin="0,0,0,4"/>
+          <Grid Margin="0,0,0,6">
+            <Grid.ColumnDefinitions>
+              <ColumnDefinition Width="*"/>
+              <ColumnDefinition Width="*"/>
+              <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+            <TextBox x:Name="ToggleKeyBox" Grid.Column="0" Margin="0,0,4,0"/>
+            <TextBox x:Name="CollapseKeyBox" Grid.Column="1" Margin="0,0,4,0"/>
+            <TextBox x:Name="OcrKeyBox" Grid.Column="2"/>
+          </Grid>
+          <Button Content="Применить клавиши" HorizontalAlignment="Left" Click="ApplyKeys" Margin="0,0,0,8"/>
+          <TextBlock x:Name="StatusText" Foreground="#FF9AA0A6" TextWrapping="Wrap"/>
+        </StackPanel>
+      </ScrollViewer>
+    </Grid>
+  </Grid>
+</Window>

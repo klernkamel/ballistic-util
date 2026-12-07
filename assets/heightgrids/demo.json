@@ -1,0 +1,11 @@
+{
+  "Map": "demo",
+  "Version": 1,
+  "OriginX": 0,
+  "OriginY": 0,
+  "WidthMeters": 900,
+  "HeightMeters": 900,
+  "Columns": 3,
+  "Rows": 3,
+  "Heights": [0, 10, 20, 5, 40, 15, 0, 0, 30]
+}
