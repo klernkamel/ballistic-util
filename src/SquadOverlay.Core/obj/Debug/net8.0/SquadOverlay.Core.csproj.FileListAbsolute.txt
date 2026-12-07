@@ -1,0 +1,11 @@
+/Users/klern/code/squad_overlay/src/SquadOverlay.Core/bin/Debug/net8.0/SquadOverlay.Core.deps.json
+/Users/klern/code/squad_overlay/src/SquadOverlay.Core/bin/Debug/net8.0/SquadOverlay.Core.dll
+/Users/klern/code/squad_overlay/src/SquadOverlay.Core/bin/Debug/net8.0/SquadOverlay.Core.pdb
+/Users/klern/code/squad_overlay/src/SquadOverlay.Core/obj/Debug/net8.0/SquadOverlay.Core.GeneratedMSBuildEditorConfig.editorconfig
+/Users/klern/code/squad_overlay/src/SquadOverlay.Core/obj/Debug/net8.0/SquadOverlay.Core.AssemblyInfoInputs.cache
+/Users/klern/code/squad_overlay/src/SquadOverlay.Core/obj/Debug/net8.0/SquadOverlay.Core.AssemblyInfo.cs
+/Users/klern/code/squad_overlay/src/SquadOverlay.Core/obj/Debug/net8.0/SquadOverlay.Core.csproj.CoreCompileInputs.cache
+/Users/klern/code/squad_overlay/src/SquadOverlay.Core/obj/Debug/net8.0/SquadOverlay.Core.dll
+/Users/klern/code/squad_overlay/src/SquadOverlay.Core/obj/Debug/net8.0/refint/SquadOverlay.Core.dll
+/Users/klern/code/squad_overlay/src/SquadOverlay.Core/obj/Debug/net8.0/SquadOverlay.Core.pdb
+/Users/klern/code/squad_overlay/src/SquadOverlay.Core/obj/Debug/net8.0/ref/SquadOverlay.Core.dll

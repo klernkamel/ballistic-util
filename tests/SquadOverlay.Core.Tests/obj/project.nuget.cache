@@ -1,0 +1,23 @@
+{
+  "version": 2,
+  "dgSpecHash": "IisfGC3HwsaNow1sqq+pJnI7dLn0dJc39KtqPCHrEORYPQmQfxchVI1arvubtbq1+b1xdA1z9bgYZE+eUgiXBQ==",
+  "success": true,
+  "projectFilePath": "/Users/klern/code/squad_overlay/tests/SquadOverlay.Core.Tests/SquadOverlay.Core.Tests.csproj",
+  "expectedPackageFiles": [
+    "/var/folders/zh/dy0dqxxs3qbgqsg762j7d8lc0000gn/T/cursor-sandbox-cache/81954f35c55a9843fd073c6cb3a7f600/nuget/microsoft.codecoverage/17.11.1/microsoft.codecoverage.17.11.1.nupkg.sha512",
+    "/var/folders/zh/dy0dqxxs3qbgqsg762j7d8lc0000gn/T/cursor-sandbox-cache/81954f35c55a9843fd073c6cb3a7f600/nuget/microsoft.net.test.sdk/17.11.1/microsoft.net.test.sdk.17.11.1.nupkg.sha512",
+    "/var/folders/zh/dy0dqxxs3qbgqsg762j7d8lc0000gn/T/cursor-sandbox-cache/81954f35c55a9843fd073c6cb3a7f600/nuget/microsoft.testplatform.objectmodel/17.11.1/microsoft.testplatform.objectmodel.17.11.1.nupkg.sha512",
+    "/var/folders/zh/dy0dqxxs3qbgqsg762j7d8lc0000gn/T/cursor-sandbox-cache/81954f35c55a9843fd073c6cb3a7f600/nuget/microsoft.testplatform.testhost/17.11.1/microsoft.testplatform.testhost.17.11.1.nupkg.sha512",
+    "/var/folders/zh/dy0dqxxs3qbgqsg762j7d8lc0000gn/T/cursor-sandbox-cache/81954f35c55a9843fd073c6cb3a7f600/nuget/newtonsoft.json/13.0.1/newtonsoft.json.13.0.1.nupkg.sha512",
+    "/var/folders/zh/dy0dqxxs3qbgqsg762j7d8lc0000gn/T/cursor-sandbox-cache/81954f35c55a9843fd073c6cb3a7f600/nuget/system.reflection.metadata/1.6.0/system.reflection.metadata.1.6.0.nupkg.sha512",
+    "/var/folders/zh/dy0dqxxs3qbgqsg762j7d8lc0000gn/T/cursor-sandbox-cache/81954f35c55a9843fd073c6cb3a7f600/nuget/xunit/2.9.2/xunit.2.9.2.nupkg.sha512",
+    "/var/folders/zh/dy0dqxxs3qbgqsg762j7d8lc0000gn/T/cursor-sandbox-cache/81954f35c55a9843fd073c6cb3a7f600/nuget/xunit.abstractions/2.0.3/xunit.abstractions.2.0.3.nupkg.sha512",
+    "/var/folders/zh/dy0dqxxs3qbgqsg762j7d8lc0000gn/T/cursor-sandbox-cache/81954f35c55a9843fd073c6cb3a7f600/nuget/xunit.analyzers/1.16.0/xunit.analyzers.1.16.0.nupkg.sha512",
+    "/var/folders/zh/dy0dqxxs3qbgqsg762j7d8lc0000gn/T/cursor-sandbox-cache/81954f35c55a9843fd073c6cb3a7f600/nuget/xunit.assert/2.9.2/xunit.assert.2.9.2.nupkg.sha512",
+    "/var/folders/zh/dy0dqxxs3qbgqsg762j7d8lc0000gn/T/cursor-sandbox-cache/81954f35c55a9843fd073c6cb3a7f600/nuget/xunit.core/2.9.2/xunit.core.2.9.2.nupkg.sha512",
+    "/var/folders/zh/dy0dqxxs3qbgqsg762j7d8lc0000gn/T/cursor-sandbox-cache/81954f35c55a9843fd073c6cb3a7f600/nuget/xunit.extensibility.core/2.9.2/xunit.extensibility.core.2.9.2.nupkg.sha512",
+    "/var/folders/zh/dy0dqxxs3qbgqsg762j7d8lc0000gn/T/cursor-sandbox-cache/81954f35c55a9843fd073c6cb3a7f600/nuget/xunit.extensibility.execution/2.9.2/xunit.extensibility.execution.2.9.2.nupkg.sha512",
+    "/var/folders/zh/dy0dqxxs3qbgqsg762j7d8lc0000gn/T/cursor-sandbox-cache/81954f35c55a9843fd073c6cb3a7f600/nuget/xunit.runner.visualstudio/2.8.2/xunit.runner.visualstudio.2.8.2.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,61 @@
+{
+  "format": 1,
+  "restore": {
+    "/Users/klern/code/squad_overlay/src/SquadOverlay.Core/SquadOverlay.Core.csproj": {}
+  },
+  "projects": {
+    "/Users/klern/code/squad_overlay/src/SquadOverlay.Core/SquadOverlay.Core.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/klern/code/squad_overlay/src/SquadOverlay.Core/SquadOverlay.Core.csproj",
+        "projectName": "SquadOverlay.Core",
+        "projectPath": "/Users/klern/code/squad_overlay/src/SquadOverlay.Core/SquadOverlay.Core.csproj",
+        "packagesPath": "/var/folders/zh/dy0dqxxs3qbgqsg762j7d8lc0000gn/T/cursor-sandbox-cache/81954f35c55a9843fd073c6cb3a7f600/nuget",
+        "outputPath": "/Users/klern/code/squad_overlay/src/SquadOverlay.Core/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/klern/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/opt/homebrew/Cellar/dotnet@8/8.0.134/libexec/sdk/8.0.134/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
